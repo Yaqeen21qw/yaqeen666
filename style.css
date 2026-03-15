@@ -1,0 +1,129 @@
+/* إعدادات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* الهيدر */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: white;
+    align-items: center;
+}
+
+.logo {
+    color: #0033ff;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+/* التبويبات */
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    background: white;
+}
+
+.tab {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    color: #888;
+    cursor: pointer;
+}
+
+.tab.active {
+    color: #000;
+    border-bottom: 3px solid #555;
+    font-weight: bold;
+}
+
+/* حاوية البطاقات */
+.container {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* تصميم البطاقة الموحد */
+.card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 180px;
+    display: flex;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-content {
+    padding: 20px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 60%;
+}
+
+.title {
+    font-size: 28px;
+    margin: 0;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    width: fit-content;
+}
+
+.badge.orange { background-color: #e67e22; }
+
+.subtitle {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.order-btn {
+    background: #0033ff;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    width: fit-content;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ألوان البطاقات */
+.taxi-card { background: linear-gradient(135deg, #1e4dff, #0026b3); }
+.food-card { background: linear-gradient(135deg, #1e4dff, #0026b3); }
+.cards-card { background: linear-gradient(135deg, #1e4dff, #0026b3); }
+
+/* تنسيق الصور */
+.card-img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* شريط العرض في أسفل البطاقة (مثل بطاقة الطعام) */
+.food-card::after {
+    
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #e67e22;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 14px;
+}
